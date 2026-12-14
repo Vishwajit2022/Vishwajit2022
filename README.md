@@ -1,88 +1,91 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+%F0%9F%91%8B;+I'm+Vishwajit+Kadlag">
-</h1>
+<h1 align="center">Hi, I'm Vishwajit Kadlag 👋</h1>
+<h3 align="center">Embedded Systems Engineer · IoT · Robotics · Electronics · Edge AI</h3>
 
-<h3 align="center">Embedded Software Developer</h3>
-<h4 align="center">(Where hardware meets software)</h4>
-
-<br/>
-
-<div align="center">
-  <a href="vishwajitkadlag@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-</div>
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Vishwajit2022&label=Profile%20views&color=0e75b6&style=flat" alt="Vishwajit2022" />
-</p>
-
-<hr>
-
-<p align="left">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Vishwajit2022" alt="Vishwajit2022" />
-  </a>
-</p>
-
-<hr>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="CodePen" height="30" width="40" />
-  </a>
-  <a href="https://www.linkedin.com/in/vishwajit-kadlag-8614b1243/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-  <a href="" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="Stack Overflow" height="30" width="40" />
-  </a>
-  <a href="" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" />
-  </a>
-</p>
-
-<hr>
-<!-- Total Contributions and GitHub Stats -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Vishwajit2022&show_icons=true&theme=default&hide_title=false" alt="GitHub Stats" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&center=true&vCenter=true&width=560&lines=Where+hardware+meets+software;ESP32+%7C+STM32+%7C+FreeRTOS+%7C+MQTT;Building+connected+devices+from+PCB+to+cloud" alt="Typing intro" />
 </p>
 
-<!-- GitHub Streak: Current and longest streak -->
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Vishwajit2022&theme=default" alt="GitHub Streak" />
+  <a href="https://www.linkedin.com/in/vishwajit-kadlag-8614b1243/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:vishwajitkadlag@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<!-- Top Languages -->
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vishwajit2022&layout=compact&theme=default" alt="Top Languages" />
-</p>
+---
 
+## 🔧 About me
 
-<h2 align="center">⚙️ Knowledge About</h2>
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,github,git" />
-  <img src="https://skillicons.dev/icons?i=javascript,c,python" />
-</div>
+I'm an embedded systems engineer who builds connected devices end to end: firmware on **ESP32** and **STM32** microcontrollers, communication over **Wi-Fi, MQTT and TLS**, real-time multitasking with **FreeRTOS**, embedded GUIs with **LVGL**, and **edge AI** on the Raspberry Pi. My work spans IoT controllers, robotics and automation, electronics and PCB design.
 
-<hr>
+- 🔌 **Embedded firmware:** C/C++, bare-metal and RTOS, peripherals, interrupts, watchdogs
+- 🌐 **IoT:** secure MQTT, web servers on microcontrollers, OTA firmware updates
+- 🤖 **Robotics & automation:** motor control and encoders, sensors, relay/timer control
+- 🧠 **Edge AI:** TensorFlow Lite object detection on Raspberry Pi
+- 📐 **Electronics:** circuit and PCB design, prototyping and debugging
 
+## 🛠️ Tech stack
+
+**Languages**
 <p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=Vishwajit2022&show_icons=true&locale=en&layout=compact" alt="Top Languages" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 </p>
 
-<p>&nbsp;
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=Vishwajit2022&show_icons=true&locale=en" alt="GitHub Stats" />
-</p>
-
+**Microcontrollers & boards**
 <p>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Vishwajit2022" alt="GitHub Streak" />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" />
+  <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white" />
 </p>
 
-<hr/>
+**Frameworks, protocols & tools**
+<p>
+  <img src="https://img.shields.io/badge/FreeRTOS-5A9E3A?style=flat-square" />
+  <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" />
+  <img src="https://img.shields.io/badge/LVGL-343839?style=flat-square" />
+  <img src="https://img.shields.io/badge/TensorFlow%20Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white" />
+  <img src="https://img.shields.io/badge/STM32CubeIDE-03234B?style=flat-square" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+</p>
 
-<div align="center">
-  <b>🐍 My Contributions Snake Game</b><br><br>
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/tejaschaudhari457/tejaschaudhari457/output/github-contribution-grid-snake.svg" />
-</div>
+**Interfaces:** UART · I2C · SPI · GPIO/interrupts · Wi-Fi · HTTP · MQTT/TLS · SWO/ITM · GSM (AT) · GPS (NMEA)
+
+## 📂 Featured projects
+
+### 🌐 ESP32 & IoT
+| Project | Description |
+|---|---|
+| [4-Channel Relay Controller](https://github.com/Vishwajit2022/4M_Relay) | ESP32 relay controller with TLS MQTT, GitHub OTA updates, dual-core FreeRTOS and watchdogs |
+| [Wi-Fi Relay Timer](https://github.com/Vishwajit2022/Relay-web-server) | Standalone ESP32 hotspot + web UI timer; settings survive power cuts (LittleFS, FreeRTOS timer) |
+| [Mist Spray Machine](https://github.com/Vishwajit2022/Mist-Spray-Machine) | ESP32 controller with DS3231 RTC, NTP sync and I2C LCD (in progress) |
+
+### 🧠 AI & Edge AI
+| Project | Description |
+|---|---|
+| [Smart Glasses for the Visually Impaired](https://github.com/Vishwajit2022/Blind-people-smart-glasses) | ESP32-CAM + ultrasonic sensing, TensorFlow Lite object detection with voice output, GPS location by SMS |
+
+### 🤖 Robotics & Motor Control
+| Project | Description |
+|---|---|
+| [DC Motor Encoder Reader](https://github.com/Vishwajit2022/Dc-Motor-With-Encoder-) | Interrupt-driven quadrature encoder: count, direction and RPM on ESP32 |
+
+### 🖥️ Embedded GUI & STM32
+| Project | Description |
+|---|---|
+| [LVGL TFT Display Template](https://github.com/Vishwajit2022/LVGL_TFT_display_340x240) | ESP32 + LVGL 9 + ILI9341 320×240 with an EEZ Studio UI |
+| [STM32 printf over SWO](https://github.com/Vishwajit2022/STM32-SimpleCode-) | STM32F446RE `printf` debugging through ITM/SWO without a UART |
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Vishwajit2022&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vishwajit2022&layout=compact&hide_border=true" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Vishwajit2022&hide_border=true" alt="GitHub streak" />
+</p>
+
+---
+<p align="center"><i>Open to collaboration on embedded, IoT and robotics projects. Feel free to reach out!</i></p>
